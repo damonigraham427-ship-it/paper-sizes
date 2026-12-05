@@ -14,10 +14,10 @@ body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-se
 .tp-section { background: #fff; border: 1px solid #d8d2c4; border-radius: 8px; padding: 14px 16px; margin: 0 0 16px; }
 .tp-sec-head { font-size: 15px; margin: 0 0 2px; }
 .tp-sec-sub { color: #6b7280; font-size: 13px; margin: 0 0 8px; }
-table { width: 100%; border-collapse: collapse; font-size: 14px; }
-th, td { text-align: left; padding: 6px 8px; border-top: 1px solid #eee9dd; }
-thead th { color: #6b7280; font-size: 13px; font-weight: 600; border-top: none; }
-tbody td:first-child { font-weight: 600; }
+.tp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.tp-box { background: #fff; border: 1px solid #d8d2c4; border-radius: 8px; padding: 12px 14px; }
+.tp-box-name { font-weight: 600; font-size: 15px; margin: 0 0 4px; }
+.tp-box-dims { font-size: 14px; margin: 0; line-height: 1.5; }
 .tp-foot { color: #6b7280; font-size: 13px; margin: 8px 0 0; }
 </style>
 </head>
@@ -30,61 +30,52 @@ tbody td:first-child { font-weight: 600; }
 <section class="tp-section">
 <h2 class="tp-sec-head">US paper sizes</h2>
 <p class="tp-sec-sub">Inches and millimeters.</p>
-<table>
-<thead><tr><th>Name</th><th>Inches</th><th>Millimeters</th></tr></thead>
-<tbody>
-<tr><td>Letter</td><td>8.5 &times; 11</td><td>216 &times; 279</td></tr>
-<tr><td>Legal</td><td>8.5 &times; 14</td><td>216 &times; 356</td></tr>
-<tr><td>Tabloid / Ledger</td><td>11 &times; 17</td><td>279 &times; 432</td></tr>
-<tr><td>Executive</td><td>7.25 &times; 10.5</td><td>184 &times; 267</td></tr>
-<tr><td>Half Letter / Statement</td><td>5.5 &times; 8.5</td><td>140 &times; 216</td></tr>
-<tr><td>ANSI C</td><td>17 &times; 22</td><td>432 &times; 559</td></tr>
-<tr><td>ANSI D</td><td>22 &times; 34</td><td>559 &times; 864</td></tr>
-<tr><td>ANSI E</td><td>34 &times; 44</td><td>864 &times; 1118</td></tr>
-<tr><td>Arch A</td><td>9 &times; 12</td><td>229 &times; 305</td></tr>
-<tr><td>Arch B</td><td>12 &times; 18</td><td>305 &times; 457</td></tr>
-<tr><td>Arch C</td><td>18 &times; 24</td><td>457 &times; 610</td></tr>
-<tr><td>Arch D</td><td>24 &times; 36</td><td>610 &times; 914</td></tr>
-<tr><td>Arch E</td><td>36 &times; 48</td><td>914 &times; 1219</td></tr>
-<tr><td>Arch E1</td><td>30 &times; 42</td><td>762 &times; 1067</td></tr>
-</tbody>
-</table>
+<div class="tp-grid">
+<div class="tp-box"><p class="tp-box-name">Letter</p><p class="tp-box-dims">8.5 &times; 11 in<br>216 &times; 279 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">Legal</p><p class="tp-box-dims">8.5 &times; 14 in<br>216 &times; 356 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">Tabloid / Ledger</p><p class="tp-box-dims">11 &times; 17 in<br>279 &times; 432 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">Executive</p><p class="tp-box-dims">7.25 &times; 10.5 in<br>184 &times; 267 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">Half Letter / Statement</p><p class="tp-box-dims">5.5 &times; 8.5 in<br>140 &times; 216 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">ANSI C</p><p class="tp-box-dims">17 &times; 22 in<br>432 &times; 559 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">ANSI D</p><p class="tp-box-dims">22 &times; 34 in<br>559 &times; 864 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">ANSI E</p><p class="tp-box-dims">34 &times; 44 in<br>864 &times; 1118 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">Arch A</p><p class="tp-box-dims">9 &times; 12 in<br>229 &times; 305 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">Arch B</p><p class="tp-box-dims">12 &times; 18 in<br>305 &times; 457 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">Arch C</p><p class="tp-box-dims">18 &times; 24 in<br>457 &times; 610 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">Arch D</p><p class="tp-box-dims">24 &times; 36 in<br>610 &times; 914 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">Arch E</p><p class="tp-box-dims">36 &times; 48 in<br>914 &times; 1219 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">Arch E1</p><p class="tp-box-dims">30 &times; 42 in<br>762 &times; 1067 mm</p></div>
+</div>
 </section>
 <section class="tp-section">
 <h2 class="tp-sec-head">ISO paper sizes (A series)</h2>
 <p class="tp-sec-sub">Inches and millimeters.</p>
-<table>
-<thead><tr><th>Name</th><th>Inches</th><th>Millimeters</th></tr></thead>
-<tbody>
-<tr><td>A0</td><td>33.1 &times; 46.8</td><td>841 &times; 1189</td></tr>
-<tr><td>A1</td><td>23.4 &times; 33.1</td><td>594 &times; 841</td></tr>
-<tr><td>A2</td><td>16.5 &times; 23.4</td><td>420 &times; 594</td></tr>
-<tr><td>A3</td><td>11.7 &times; 16.5</td><td>297 &times; 420</td></tr>
-<tr><td>A4</td><td>8.3 &times; 11.7</td><td>210 &times; 297</td></tr>
-<tr><td>A5</td><td>5.8 &times; 8.3</td><td>148 &times; 210</td></tr>
-<tr><td>A6</td><td>4.1 &times; 5.8</td><td>105 &times; 148</td></tr>
-<tr><td>A7</td><td>2.9 &times; 4.1</td><td>74 &times; 105</td></tr>
-<tr><td>A8</td><td>2.0 &times; 2.9</td><td>52 &times; 74</td></tr>
-</tbody>
-</table>
+<div class="tp-grid">
+<div class="tp-box"><p class="tp-box-name">A0</p><p class="tp-box-dims">33.1 &times; 46.8 in<br>841 &times; 1189 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">A1</p><p class="tp-box-dims">23.4 &times; 33.1 in<br>594 &times; 841 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">A2</p><p class="tp-box-dims">16.5 &times; 23.4 in<br>420 &times; 594 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">A3</p><p class="tp-box-dims">11.7 &times; 16.5 in<br>297 &times; 420 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">A4</p><p class="tp-box-dims">8.3 &times; 11.7 in<br>210 &times; 297 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">A5</p><p class="tp-box-dims">5.8 &times; 8.3 in<br>148 &times; 210 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">A6</p><p class="tp-box-dims">4.1 &times; 5.8 in<br>105 &times; 148 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">A7</p><p class="tp-box-dims">2.9 &times; 4.1 in<br>74 &times; 105 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">A8</p><p class="tp-box-dims">2.0 &times; 2.9 in<br>52 &times; 74 mm</p></div>
+</div>
 </section>
 <section class="tp-section">
 <h2 class="tp-sec-head">Whiteboard sizes</h2>
 <p class="tp-sec-sub">Common office boards, in feet, inches, and millimeters.</p>
-<table>
-<thead><tr><th>Size</th><th>Inches</th><th>Millimeters</th></tr></thead>
-<tbody>
-<tr><td>Small (1.5 &times; 2 ft)</td><td>18 &times; 24</td><td>457 &times; 610</td></tr>
-<tr><td>2 &times; 3 ft</td><td>24 &times; 36</td><td>610 &times; 914</td></tr>
-<tr><td>3 &times; 4 ft</td><td>36 &times; 48</td><td>914 &times; 1219</td></tr>
-<tr><td>4 &times; 4 ft</td><td>48 &times; 48</td><td>1219 &times; 1219</td></tr>
-<tr><td>4 &times; 5 ft</td><td>48 &times; 60</td><td>1219 &times; 1524</td></tr>
-<tr><td>4 &times; 6 ft</td><td>48 &times; 72</td><td>1219 &times; 1829</td></tr>
-<tr><td>4 &times; 8 ft</td><td>48 &times; 96</td><td>1219 &times; 2438</td></tr>
-<tr><td>4 &times; 10 ft</td><td>48 &times; 120</td><td>1219 &times; 3048</td></tr>
-<tr><td>4 &times; 12 ft</td><td>48 &times; 144</td><td>1219 &times; 3658</td></tr>
-</tbody>
-</table>
+<div class="tp-grid">
+<div class="tp-box"><p class="tp-box-name">Small (1.5 &times; 2 ft)</p><p class="tp-box-dims">18 &times; 24 in<br>457 &times; 610 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">2 &times; 3 ft</p><p class="tp-box-dims">24 &times; 36 in<br>610 &times; 914 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">3 &times; 4 ft</p><p class="tp-box-dims">36 &times; 48 in<br>914 &times; 1219 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">4 &times; 4 ft</p><p class="tp-box-dims">48 &times; 48 in<br>1219 &times; 1219 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">4 &times; 5 ft</p><p class="tp-box-dims">48 &times; 60 in<br>1219 &times; 1524 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">4 &times; 6 ft</p><p class="tp-box-dims">48 &times; 72 in<br>1219 &times; 1829 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">4 &times; 8 ft</p><p class="tp-box-dims">48 &times; 96 in<br>1219 &times; 2438 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">4 &times; 10 ft</p><p class="tp-box-dims">48 &times; 120 in<br>1219 &times; 3048 mm</p></div>
+<div class="tp-box"><p class="tp-box-name">4 &times; 12 ft</p><p class="tp-box-dims">48 &times; 144 in<br>1219 &times; 3658 mm</p></div>
+</div>
 </section>
 <p class="tp-foot">Reference only.</p>
 </main>
